@@ -23,3 +23,6 @@ table { table-layout: fixed; word-break: break-word; overflow-wrap: anywhere; }
 }
 
 .card { border-left: 5px solid var(--brand); }
+/* Enlace a la portada en las páginas legales */
+.home-link { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; margin-bottom: 6px; padding: 0 16px; border-radius: 999px; background: #ffc928; color: #141414; font-weight: 700; font-size: 15px; text-decoration: none; }
+.home-link span { font-size: 20px; line-height: 1; }

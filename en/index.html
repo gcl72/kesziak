@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../home.css?v=5">
+<link rel="stylesheet" href="../home.css?v=7">
 </head>
 <body>
 
@@ -194,6 +194,16 @@
       document.querySelectorAll('.dev-pane').forEach(function (p) { p.hidden = p.dataset.pane !== b.dataset.dev })
     })
   })
+</script>
+<a href="#top" class="to-top" aria-label="Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+<script>
+  // Botón «volver arriba»: aparece al bajar
+  (function () {
+    var b = document.querySelector('.to-top')
+    function f() { b.classList.toggle('show', window.scrollY > 600) }
+    window.addEventListener('scroll', f, { passive: true }); f()
+    b.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }) })
+  })()
 </script>
 </body>
 </html>
