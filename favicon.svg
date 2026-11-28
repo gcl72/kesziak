@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE14D"/><stop offset="1" stop-color="#FFC400"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <ellipse cx="520" cy="842" rx="270" ry="24" fill="#000" opacity=".12"/>
+  <!-- Hoja de la lista, inclinada, asomando del carrito -->
+  <g transform="rotate(-10 560 360)">
+    <rect x="420" y="200" width="290" height="330" rx="36" fill="#000" opacity=".10" transform="translate(10 14)"/>
+    <rect x="420" y="200" width="290" height="330" rx="36" fill="#ffffff"/>
+    <g fill="none" stroke="#1a1a1a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M462 268 l22 22 l40 -44"/>
+      <path d="M462 348 l22 22 l40 -44"/>
+    </g>
+    <g stroke-linecap="round" stroke-width="24">
+      <path d="M560 272 H668" stroke="#9a9a9a"/>
+      <path d="M560 352 H668" stroke="#9a9a9a"/>
+      <path d="M470 430 H668" stroke="#cfcfcf"/>
+    </g>
+  </g>
+  <!-- Carrito -->
+  <path d="M150 300 H236 L316 640 H740" fill="none" stroke="#1a1a1a" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M262 440 H858 L800 612 Q788 664 744 664 H312 Z" fill="#1a1a1a"/>
+  <rect x="352" y="508" width="400" height="34" rx="17" fill="#FFD21F"/>
+  <circle cx="378" cy="760" r="52" fill="#1a1a1a"/>
+  <circle cx="696" cy="760" r="52" fill="#1a1a1a"/>
+  <circle cx="378" cy="760" r="16" fill="#5a5a5a"/>
+  <circle cx="696" cy="760" r="16" fill="#5a5a5a"/>
+  <!-- Destello -->
+  <g stroke="#1a1a1a" stroke-width="22" stroke-linecap="round">
+    <path d="M770 190 L798 140"/><path d="M806 236 L862 214"/>
+  </g>
+</svg>
