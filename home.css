@@ -186,3 +186,10 @@ footer nav.langs a.on { color: var(--ink); font-weight: 700; pointer-events: non
 .lang-pop a { padding: 10px 12px; border-radius: 9px; color: inherit; text-decoration: none; font-weight: 600; }
 .lang-pop a.on { background: #fff4cc; }
 @media (hover: hover) { .lang-pop a:hover { background: #f3f3ef; } }
+
+/* Menú de la semana (1.1): solo el anuncio, sin pantallas (el usuario no quiere dar pistas a la competencia) */
+.menu-week { text-align: center; }
+.menu-week > div { max-width: 640px; margin: 0 auto; }
+.menu-week p { color: var(--muted); }
+/* Una sola pantalla de iPad en su pestaña */
+.dev-pane[data-pane="ipad"] { grid-template-columns: minmax(0, 860px); justify-content: center; }
