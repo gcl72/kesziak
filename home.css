@@ -12,7 +12,7 @@ img { display: block; max-width: 100%; }
 .nav { position: sticky; top: 0; z-index: 5; display: flex; align-items: center; gap: 24px; padding: 12px max(20px, calc((100vw - 1160px) / 2));
   background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
 .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.1rem; text-decoration: none; margin-right: auto; }
-.logo { width: 32px; height: 32px; border-radius: 9px; background: url("favicon.svg?v=4") center / cover no-repeat; }
+.logo { width: 32px; height: 32px; border-radius: 9px; background: url("favicon.svg?v=5") center / cover no-repeat; }
 .nav nav { display: flex; gap: 22px; font-size: .92rem; font-weight: 600; }
 .nav nav a { text-decoration: none; color: var(--muted); }
 @media (hover: hover) { .nav nav a:hover { color: var(--ink); } }
