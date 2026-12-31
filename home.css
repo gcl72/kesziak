@@ -216,3 +216,11 @@ footer .pie-cols { display: flex; flex-wrap: nowrap; gap: 64px; }
 }
 /* En el móvil, los botones van siempre centrados, con su texto */
 @media (max-width: 700px) { .hero-text { text-align: center; } .hero-text .cta, .hero-text .trust { justify-content: center; } }
+
+/* Tres artículos del blog en la portada (solo en español) */
+.blog-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 26px; }
+.blog-card { display: flex; flex-direction: column; padding: 10px 10px 22px; border: 1px solid var(--line); border-radius: 22px; background: var(--card); color: var(--ink); text-decoration: none; transition: transform .2s ease; }
+.blog-card img { display: block; width: 100%; height: auto; border-radius: 14px; } .blog-card h3 { margin: 18px 12px 8px; font-size: 1.2rem; line-height: 1.28; text-wrap: pretty; } .blog-card p { margin: 0 12px; color: var(--muted); line-height: 1.5; }
+@media (hover: hover) { .blog-card:hover { transform: translateY(-3px); } }
+.blog-todo { margin: 24px 0 0; text-align: center; } .blog-todo a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 24px; border-radius: 999px; background: var(--brand); color: #141414; font-weight: 700; text-decoration: none; }
+@media (max-width: 760px) { .blog-cards { grid-template-columns: 1fr; } }

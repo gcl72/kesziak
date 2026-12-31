@@ -94,7 +94,7 @@ summary h3 { font-size: 17px; margin: 0; } summary::after { content: '+'; font-s
 /* Móvil: las tablas caben sin deslizar */
 @media (max-width: 560px) { thead tr th:not(.x) { white-space: normal; vertical-align: bottom; line-height: 1.25; } td:not(:last-child), thead th:not(:first-child) { padding-left: 5px; padding-right: 5px; } .txt td { white-space: normal; } }
 /* Enlaces a otros artículos, en negrita */
-article p a[href^="/blog/"], article li a[href^="/blog/"] { font-weight: 700; }
+article p a[href^="/"], article li a[href^="/"] { font-weight: 700; }
 /* Tarjetas de la app dentro del texto */
 .cap { margin: 28px 0; max-width: 560px; } .cap img { display: block; width: 100%; border-radius: 16px; border: 1px solid var(--line); } .cap figcaption { margin-top: 10px; font-size: 14px; line-height: 1.5; color: var(--muted); }
 /* Imágenes y tablas centradas en la caja del artículo */
