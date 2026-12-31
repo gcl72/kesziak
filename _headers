@@ -1,0 +1,6 @@
+# Cloudflare Pages: las direcciones de prueba pages.dev no salen en Google (solo kesziak.com)
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
