@@ -218,3 +218,5 @@ footer .pie-cols { display: flex; flex-wrap: nowrap; gap: 64px; }
   .pie-cols .pie-legal { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; justify-items: center; } .pie-legal h2 { grid-column: 1 / -1; }
   .pie .langs { display: grid; grid-template-columns: repeat(3, 1fr); justify-items: center; } .pie .langs a { min-height: 44px; }
 }
+/* En el móvil, los botones van siempre centrados, con su texto */
+@media (max-width: 700px) { .hero-text { text-align: center; } .hero-text .cta, .hero-text .trust { justify-content: center; } }

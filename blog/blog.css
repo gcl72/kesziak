@@ -151,3 +151,5 @@ thead { background: #141414; } thead th { color: #fff; } tfoot th, tfoot td { bo
 @media (min-width: 701px) and (max-width: 899px) { .post.big h2 { font-size: 27px; } .post.big p { font-size: 17px; } }
 .row { justify-content: flex-end; margin-top: 28px; }
 @media (max-width: 700px) { .row { display: none; } .post.big { margin-bottom: 20px; } }
+/* En el móvil, los botones van siempre centrados, con su texto */
+@media (max-width: 700px) { article .cta { text-align: center; } article .cta .btn, article .cta .store { margin-left: auto; margin-right: auto; } .cta .store span { text-align: left; } }
