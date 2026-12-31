@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../favicon.svg?v=5" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=5">
-<link rel="stylesheet" href="../home.css?v=120">
+<link rel="stylesheet" href="../home.css?v=122">
 </head>
 <body>
 
@@ -189,15 +189,27 @@
   </section>
 </main>
 
-<footer>
-  <span>© 2026 Kesziak · Grocery list manager. All rights reserved.</span>
-  <nav>
-    <a href="support.html">Support</a>
-    <a href="privacy.html">Privacy</a>
-    <a href="terms.html">Terms</a>
-    <a href="cookies.html">Cookies</a>
-    <a href="legal-notice.html">Legal notice</a>
-  </nav>
+<footer class="pie">
+  <div class="pie-top">
+    <div class="pie-marca"><a class="brand" href="#top"><span class="logo" aria-hidden="true"></span>Kesziak</a><p>Grocery lists</p></div>
+    <nav class="pie-cols" aria-label="Sections">
+      <div><h2>Sections</h2>
+        <a href="#funciones">Features</a>
+        <a href="#hogar">Household</a>
+        <a href="#precio">Pricing</a>
+      </div>
+      <div><h2>Help</h2>
+        <a href="#preguntas">FAQ</a>
+        <a href="support.html">Support</a>
+      </div>
+      <div class="pie-legal"><h2>Legal</h2>
+        <a href="terms.html">Terms</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="legal-notice.html">Legal notice</a>
+      </div>
+    </nav>
+  </div>
   <nav id="idiomas" class="langs" aria-label="Language">
     <a href="../" lang="es">Español</a>
     <a href="../en/" class="on" aria-current="page" lang="en">English</a>
@@ -206,6 +218,7 @@
     <a href="../it/" lang="it">Italiano</a>
     <a href="../pt/" lang="pt-BR">Português</a>
   </nav>
+  <p class="pie-fin">© 2026 Kesziak</p>
 </footer>
 
 

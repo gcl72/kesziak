@@ -22,7 +22,7 @@
 <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../favicon.svg?v=5" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=5">
-<link rel="stylesheet" href="../home.css?v=120">
+<link rel="stylesheet" href="../home.css?v=122">
 </head>
 <body>
 
@@ -191,15 +191,27 @@
   </section>
 </main>
 
-<footer>
-  <span>© 2026 Kesziak · Gerenciador de listas de compras. Todos os direitos reservados.</span>
-  <nav>
-    <a href="support.html">Suporte</a>
-    <a href="privacy.html">Privacidade</a>
-    <a href="terms.html">Termos</a>
-    <a href="../en/cookies.html">Cookies</a>
-    <a href="../en/legal-notice.html">Aviso legal</a>
-  </nav>
+<footer class="pie">
+  <div class="pie-top">
+    <div class="pie-marca"><a class="brand" href="#top"><span class="logo" aria-hidden="true"></span>Kesziak</a><p>Listas de compras</p></div>
+    <nav class="pie-cols" aria-label="Seções">
+      <div><h2>Seções</h2>
+        <a href="#funciones">Recursos</a>
+        <a href="#hogar">Casa</a>
+        <a href="#precio">Preços</a>
+      </div>
+      <div><h2>Ajuda</h2>
+        <a href="#preguntas">Perguntas</a>
+        <a href="support.html">Suporte</a>
+      </div>
+      <div class="pie-legal"><h2>Informações legais</h2>
+        <a href="terms.html">Termos</a>
+        <a href="privacy.html">Privacidade</a>
+        <a href="../en/cookies.html">Cookies</a>
+        <a href="../en/legal-notice.html">Aviso legal</a>
+      </div>
+    </nav>
+  </div>
   <nav id="idiomas" class="langs" aria-label="Language">
     <a href="../" lang="es">Español</a>
     <a href="../en/" lang="en">English</a>
@@ -208,6 +220,7 @@
     <a href="../it/" lang="it">Italiano</a>
     <a href="../pt/" class="on" aria-current="page" lang="pt-BR">Português</a>
   </nav>
+  <p class="pie-fin">© 2026 Kesziak</p>
 </footer>
 
 

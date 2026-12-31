@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg?v=5" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=5">
-<link rel="stylesheet" href="home.css?v=120">
+<link rel="stylesheet" href="home.css?v=122">
 </head>
 <body>
 
@@ -33,6 +33,7 @@
     <a href="#precio">Precio</a>
     <a href="#preguntas">Preguntas</a>
   </nav>
+  <a class="blog-m" href="blog/">Blog</a>
   <details class="lang-menu"><summary class="lang" aria-label="Idioma / Language">ES <span aria-hidden="true">⌄</span></summary><div class="lang-pop"><a href="./" class="on" aria-current="page" hreflang="es">Español</a><a href="en/" hreflang="en">English</a><a href="de/" hreflang="de">Deutsch</a><a href="fr/" hreflang="fr">Français</a><a href="it/" hreflang="it">Italiano</a><a href="pt/" hreflang="pt">Português</a></div></details>
   <a class="btn btn-dark small" href="https://apps.apple.com/es/app/id6846206424">Descargar</a>
 </header>
@@ -189,15 +190,28 @@
   </section>
 </main>
 
-<footer>
-  <span>© 2026 Kesziak · Gestor de listas de la compra. Todos los derechos reservados.</span>
-  <nav>
-    <a href="soporte.html">Soporte</a>
-    <a href="privacidad.html">Privacidad</a>
-    <a href="condiciones.html">Condiciones</a>
-    <a href="cookies.html">Cookies</a>
-    <a href="aviso-legal.html">Aviso legal</a>
-  </nav>
+<footer class="pie">
+  <div class="pie-top">
+    <div class="pie-marca"><a class="brand" href="#top"><span class="logo" aria-hidden="true"></span>Kesziak</a><p>Listas de la compra</p></div>
+    <nav class="pie-cols" aria-label="Secciones">
+      <div><h2>Secciones</h2>
+        <a href="#funciones">Funciones</a>
+        <a href="#hogar">Hogar</a>
+        <a href="#precio">Precio</a>
+      </div>
+      <div><h2>Ayuda</h2>
+        <a href="#preguntas">Preguntas</a>
+        <a href="soporte.html">Soporte</a>
+        <a href="blog/">Blog</a>
+      </div>
+      <div class="pie-legal"><h2>Información legal</h2>
+        <a href="condiciones.html">Condiciones</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="cookies.html">Cookies</a>
+        <a href="aviso-legal.html">Aviso legal</a>
+      </div>
+    </nav>
+  </div>
   <nav id="idiomas" class="langs" aria-label="Language">
     <a href="./" class="on" aria-current="page" lang="es">Español</a>
     <a href="en/" lang="en">English</a>
@@ -206,6 +220,7 @@
     <a href="it/" lang="it">Italiano</a>
     <a href="pt/" lang="pt-BR">Português</a>
   </nav>
+  <p class="pie-fin">© 2026 Kesziak</p>
 </footer>
 
 

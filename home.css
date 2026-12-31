@@ -193,3 +193,28 @@ footer nav.langs a.on { color: var(--ink); font-weight: 700; pointer-events: non
 .menu-week p { color: var(--muted); }
 /* Una sola pantalla de iPad en su pestaña */
 .dev-pane[data-pane="ipad"] { grid-template-columns: minmax(0, 860px); justify-content: center; }
+
+/* Botón del blog en la cabecera, en todos los tamaños (solo en español) */
+.blog-m { display: inline-flex; align-items: center; min-height: 40px; padding: 0 18px; border-radius: 999px; background: var(--brand); color: #141414; font-size: .92rem; font-weight: 700; text-decoration: none; }
+@media (hover: hover) { .blog-m:hover { filter: brightness(.95); } }
+@media (max-width: 520px) { .nav:has(.blog-m) { gap: 8px; padding-left: 16px; padding-right: 16px; } .nav .blog-m { padding: 0 14px; } .nav:has(.blog-m) .btn { padding-left: 14px; padding-right: 14px; } }
+@media (max-width: 371px) { .nav .blog-m { display: none; } }
+
+/* Pie: marca, enlaces en columnas con títulos centrados, idiomas y año */
+.pie { display: block; padding-top: 44px; padding-bottom: 32px; }
+.pie-top { display: flex; justify-content: space-between; gap: 40px 64px; }
+.pie-marca .brand { color: var(--ink); font-size: 1.25rem; margin: 0; } .pie-marca p { margin: 12px 0 0; }
+footer .pie-cols { display: flex; flex-wrap: nowrap; gap: 64px; }
+.pie-cols > div { display: flex; flex-direction: column; align-items: center; text-align: center; min-width: 96px; }
+.pie-cols h2 { margin: 0 0 8px; font-size: .92rem; font-weight: 700; letter-spacing: 0; line-height: 1.4; color: var(--ink); }
+.pie-cols a { display: flex; align-items: center; min-height: 36px; font-size: .95rem; }
+@media (hover: hover) { .pie a:hover { color: var(--ink); } }
+.pie .langs { justify-content: center; gap: 4px 20px; margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--line); } .pie .langs a { display: flex; align-items: center; min-height: 36px; }
+.pie-fin { margin: 10px 0 0; text-align: center; font-size: .85rem; }
+@media (max-width: 760px) {
+  .pie-top { flex-direction: column; gap: 32px; } .pie-marca { text-align: center; } .pie-marca .brand { justify-content: center; }
+  footer .pie-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 24px; }
+  .pie-cols a { min-height: 44px; font-size: 1rem; } .pie-cols h2 { font-size: .95rem; margin-bottom: 4px; }
+  .pie-cols .pie-legal { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; justify-items: center; } .pie-legal h2 { grid-column: 1 / -1; }
+  .pie .langs { display: grid; grid-template-columns: repeat(3, 1fr); justify-items: center; } .pie .langs a { min-height: 44px; }
+}
