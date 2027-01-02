@@ -22,3 +22,45 @@ up.onclick = () => scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-mot
 document.body.append(up);
 const showUp = () => up.classList.toggle('show', scrollY > innerHeight * .8);
 addEventListener('scroll', showUp, { passive: true }); showUp();
+
+// Imprimir solo la lista
+const imp = document.querySelector('.imprimir');
+if (imp) {
+  imp.hidden = false;
+  imp.onclick = () => { document.body.classList.add('solo-lista'); print(); };
+  addEventListener('afterprint', () => document.body.classList.remove('solo-lista'));
+}
+// Calculadora de la cena con invitados
+const calc = document.querySelector('.calc');
+if (calc) {
+  calc.hidden = false;
+  const campo = calc.querySelector('input');
+  const num = i => Math.min(50, Math.max(0, Math.floor(+i.value) || 0));
+  const es = n => n.toLocaleString('es-ES', { maximumFractionDigits: 2 });
+  const pinta = () => {
+    const p = num(campo);
+    calc.querySelectorAll('dd').forEach(d => { const g = d.dataset.g * p; d.textContent = d.dataset.l ? es(d.dataset.l * p) + ' l' : g >= 1000 ? es(g / 1000) + ' kg' : es(g) + ' g'; });
+  };
+  const [menos, mas] = calc.querySelectorAll('.paso button');
+  const todo = () => { pinta(); menos.disabled = num(campo) <= 1; mas.disabled = num(campo) >= 50; };
+  for (const x of [menos, mas]) x.onclick = () => { campo.value = Math.min(50, Math.max(1, num(campo) + +x.dataset.d)); todo(); };
+  campo.addEventListener('change', () => { campo.value = Math.max(1, num(campo)); todo(); });
+  calc.addEventListener('input', todo); todo();
+}
+// Índice plegable en móvil y tableta
+const toc = document.querySelector('.toc');
+if (toc) {
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'toc-btn'; b.setAttribute('aria-expanded', 'false');
+  b.innerHTML = '<i aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></i><span>En este artículo</span><small>' + toc.querySelectorAll('li').length + ' apartados</small><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+  const abre = v => { toc.classList.toggle('abierto', v); b.setAttribute('aria-expanded', v); };
+  b.onclick = () => abre(!toc.classList.contains('abierto'));
+  // Al elegir un apartado: se pliega primero y luego se va a él, para no quedarse corto
+  toc.addEventListener('click', e => {
+    const a = e.target.closest('a');
+    if (!a || !toc.classList.contains('abierto') || getComputedStyle(b).display === 'none') return;
+    e.preventDefault(); abre(false); history.pushState(null, '', a.hash);
+    const h = document.querySelector(a.hash); h.tabIndex = -1; h.scrollIntoView(); h.focus({ preventScroll: true });
+  });
+  toc.classList.add('js'); toc.prepend(b);
+}
